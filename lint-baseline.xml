@@ -96,37 +96,4 @@
             column="48"/>
     </issue>
 
-    <issue
-        id="TrustAllX509TrustManager"
-        message="`checkClientTrusted` is empty, which could cause insecure network traffic due to trusting arbitrary TLS/SSL certificates presented by peers"
-        errorLine1="          public void checkClientTrusted(X509Certificate[] certs, String authType) {}"
-        errorLine2="                      ~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/java/io/conekta/ApiInvoker.java"
-            line="432"
-            column="23"/>
-    </issue>
-
-    <issue
-        id="TrustAllX509TrustManager"
-        message="`checkServerTrusted` is empty, which could cause insecure network traffic due to trusting arbitrary TLS/SSL certificates presented by peers"
-        errorLine1="          public void checkServerTrusted(X509Certificate[] certs, String authType) {}"
-        errorLine2="                      ~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/java/io/conekta/ApiInvoker.java"
-            line="433"
-            column="23"/>
-    </issue>
-
-    <issue
-        id="CustomX509TrustManager"
-        message="Implementing a custom `X509TrustManager` is error-prone and likely to be insecure. It is likely to disable certificate validation altogether, and is non-trivial to implement correctly without calling Android&apos;s default implementation."
-        errorLine1="        new X509TrustManager() {"
-        errorLine2="            ~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/java/io/conekta/ApiInvoker.java"
-            line="428"
-            column="13"/>
-    </issue>
-
 </issues>
